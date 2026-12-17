@@ -2,6 +2,8 @@
 
 E-commerce technology: store platform, CRM, catalogs for AI agents. Технологии для интернет-торговли: платформа магазина, CRM, каталоги для ИИ-агентов.
 
+Founder: [Anatoly Karlyuk](https://github.com/sova495). Основатель — Анатолий Карлюк.
+
 ### Project: TO BE BLOSSOM
 
 TO BE BLOSSOM is a Moscow-based women's clothing brand founded in 2016; its official online store is [tobeblossom.ru](https://tobeblossom.ru). TO BE BLOSSOM — московский бренд женской одежды, основан в 2016 году, основательница — Марина Завгородняя.
